@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:23:22.671000+00:00",
+ "updated": "2026-11-29T16:30:18.224000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -4501,6 +4501,15 @@
      "tier": "wait"
     },
     {
+     "shop": "PlayerLand",
+     "platform": "PC",
+     "amount": 10.99,
+     "regular": 14.0,
+     "low": 9.41,
+     "url": "https://itad.link/019bfb09-3efa-73fb-b0fe-f96025b34951/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
      "shop": "GameBillet",
      "platform": "PC",
      "amount": 11.19,
@@ -4516,15 +4525,6 @@
      "regular": 13.99,
      "low": 9.41,
      "url": "https://itad.link/019852bb-3fc8-70f3-8a24-e18e8bba2073/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "AllYouPlay",
-     "platform": "PC",
-     "amount": 11.19,
-     "regular": 13.99,
-     "low": 9.41,
-     "url": "https://itad.link/018e8987-6035-71b5-a88e-1c84dc100909/?app=w5ppeb",
      "tier": "wait"
     }
    ],
