@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-03T09:25:02.564000+00:00",
- "checked": "2026-12-03T09:25:03.419938+00:00",
+ "updated": "2026-12-03T18:56:07.819000+00:00",
+ "checked": "2026-12-03T18:56:08.413947+00:00",
  "priced": 68,
- "finds": 16,
+ "finds": 7,
  "sources": {
   "pc": 60,
   "xbox": 12,
   "playstation": 22,
   "switch": 10
  },
- "warnings": [
-  "16 games Worth it (0 on our own record alone) - sale season?"
- ],
+ "warnings": [],
  "ok": true
 }
