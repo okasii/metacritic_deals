@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:29:58.171000+00:00",
+ "updated": "2026-12-05T16:34:55.837000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -697,8 +697,8 @@
     {
      "shop": "IndieGala Store",
      "platform": "PC",
-     "amount": 55.4,
-     "regular": 55.4,
+     "amount": 55.37,
+     "regular": 55.37,
      "low": 32.46,
      "url": "https://itad.link/01920bcf-6b5d-714a-8566-c4378dce0855/?app=w5ppeb",
      "tier": "wait"
@@ -1652,15 +1652,6 @@
      "tier": "wait"
     },
     {
-     "shop": "Fanatical",
-     "platform": "PC",
-     "amount": 33.99,
-     "regular": 39.99,
-     "low": 2.49,
-     "url": "https://itad.link/018d9386-b8db-71f7-ad8c-f142c65fd025/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "GamesPlanet DE",
      "platform": "PC",
      "amount": 35.99,
@@ -1676,6 +1667,15 @@
      "regular": 39.99,
      "low": 2.49,
      "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352932a37/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "WinGameStore",
+     "platform": "PC",
+     "amount": 36.93,
+     "regular": 36.93,
+     "low": 2.49,
+     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd364dc225d/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1968,21 +1968,21 @@
      "tier": "wait"
     },
     {
-     "shop": "Fanatical",
-     "platform": "PC",
-     "amount": 32.79,
-     "regular": 39.99,
-     "low": 12.66,
-     "url": "https://itad.link/018d9386-d551-7173-84ae-808714445068/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "WinGameStore",
      "platform": "PC",
      "amount": 32.87,
      "regular": 36.93,
      "low": 12.66,
      "url": "https://itad.link/018d9386-d550-72b1-872a-5f4db5715721/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "platform": "PC",
+     "amount": 35.99,
+     "regular": 39.99,
+     "low": 12.66,
+     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da8ebb7e5/?app=w5ppeb",
      "tier": "wait"
     },
     {
