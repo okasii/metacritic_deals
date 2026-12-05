@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:34:55.837000+00:00",
+ "updated": "2026-12-05T23:20:08.824000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -2927,23 +2927,14 @@
    "year": 2023,
    "metascore": 91,
    "price": {
-    "amount": 5.99,
+    "amount": 8.99,
     "regular": 29.99,
-    "shop": "Steam",
+    "shop": "GOG",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478a5b8b6a/?app=w5ppeb"
+    "url": "https://itad.link/018d9386-171b-71b4-a5ac-f54788fe7410/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/against-the-storm.jpg",
    "deals": [
-    {
-     "shop": "Steam",
-     "platform": "PC",
-     "amount": 5.99,
-     "regular": 29.99,
-     "low": 5.99,
-     "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478a5b8b6a/?app=w5ppeb",
-     "tier": "worth"
-    },
     {
      "shop": "GOG",
      "platform": "PC",
@@ -2988,21 +2979,30 @@
      "low": 5.99,
      "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478b0c3e68/?app=w5ppeb",
      "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "platform": "PC",
+     "amount": 29.99,
+     "regular": 29.99,
+     "low": 5.99,
+     "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478bace319/?app=w5ppeb",
+     "tier": "wait"
     }
    ],
    "platforms": [
     {
      "platform": "pc",
-     "amount": 5.99,
+     "amount": 8.99,
      "regular": 29.99,
-     "shop": "Steam",
+     "shop": "GOG",
      "low": 5.99,
-     "verdict": "worth"
+     "verdict": "wait"
     }
    ],
    "low": 5.99,
-   "verdict": "worth",
-   "reason": "matches the all-time low (Nov 2026)"
+   "verdict": "wait",
+   "reason": "2-year low is €5.99"
   },
   {
    "slug": "diablo-iv",
@@ -3842,23 +3842,14 @@
    "year": 2022,
    "metascore": 90,
    "price": {
-    "amount": 9.8,
-    "regular": 24.5,
-    "shop": "Steam",
+    "amount": 19.99,
+    "regular": 19.99,
+    "shop": "Epic Game Store",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-bcad-730d-9d7b-a607cbfa5123/?app=w5ppeb"
+    "url": "https://itad.link/018d959f-13fb-7070-8be4-03921f5d0c23/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/rogue-legacy-2.jpg",
    "deals": [
-    {
-     "shop": "Steam",
-     "platform": "PC",
-     "amount": 9.8,
-     "regular": 24.5,
-     "low": 7.99,
-     "url": "https://itad.link/018d9386-bcad-730d-9d7b-a607cbfa5123/?app=w5ppeb",
-     "tier": "wait"
-    },
     {
      "shop": "Epic Game Store",
      "platform": "PC",
@@ -3878,6 +3869,15 @@
      "tier": "wait"
     },
     {
+     "shop": "Steam",
+     "platform": "PC",
+     "amount": 24.5,
+     "regular": 24.5,
+     "low": 7.99,
+     "url": "https://itad.link/018d9386-bcad-730d-9d7b-a607cbfa5123/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
      "shop": "Microsoft Store",
      "platform": "Xbox",
      "amount": 24.99,
@@ -3890,9 +3890,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 9.8,
-     "regular": 24.5,
-     "shop": "Steam",
+     "amount": 19.99,
+     "regular": 19.99,
+     "shop": "Epic Game Store",
      "low": 7.99,
      "verdict": "wait"
     },
@@ -3998,23 +3998,14 @@
    "year": 2023,
    "metascore": 90,
    "price": {
-    "amount": 9.19,
+    "amount": 19.54,
     "regular": 22.99,
-    "shop": "Steam",
+    "shop": "Playsum",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d8c4cbcc2/?app=w5ppeb"
+    "url": "https://itad.link/019dd045-0897-71a4-a2d6-03b06836893c/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/cocoon.jpg",
    "deals": [
-    {
-     "shop": "Steam",
-     "platform": "PC",
-     "amount": 9.19,
-     "regular": 22.99,
-     "low": 7.26,
-     "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d8c4cbcc2/?app=w5ppeb",
-     "tier": "wait"
-    },
     {
      "shop": "GamesPlanet FR",
      "platform": "PC",
@@ -4061,6 +4052,15 @@
      "tier": "wait"
     },
     {
+     "shop": "GameBillet",
+     "platform": "PC",
+     "amount": 21.61,
+     "regular": 22.99,
+     "low": 7.26,
+     "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d9aabcfa7/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
      "shop": "PlayStation Store",
      "platform": "PlayStation",
      "amount": 24.95,
@@ -4073,9 +4073,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 9.19,
+     "amount": 19.54,
      "regular": 22.99,
-     "shop": "Steam",
+     "shop": "Playsum",
      "low": 7.26,
      "verdict": "wait"
     },
