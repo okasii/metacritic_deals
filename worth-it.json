@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:35:34.994000+00:00",
+ "updated": "2026-12-06T23:28:37.563000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -45,8 +45,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 33.23,
-     "regular": 36.93,
+     "amount": 33.25,
+     "regular": 36.95,
      "low": 3.59,
      "url": "https://itad.link/018d9386-4e5d-715f-a47b-15779d67d618/?app=w5ppeb",
      "tier": "wait"
@@ -155,15 +155,6 @@
    "cover": "https://worthityet.com/static/covers/elden-ring.jpg",
    "deals": [
     {
-     "shop": "WinGameStore",
-     "platform": "PC",
-     "amount": 53.55,
-     "regular": 55.4,
-     "low": 27.99,
-     "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b4787aba/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "Muve",
      "platform": "PC",
      "amount": 53.57,
@@ -173,12 +164,30 @@
      "tier": "wait"
     },
     {
+     "shop": "WinGameStore",
+     "platform": "PC",
+     "amount": 53.58,
+     "regular": 55.43,
+     "low": 27.99,
+     "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b4787aba/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
      "shop": "Fanatical",
      "platform": "PC",
      "amount": 53.88,
      "regular": 59.99,
      "low": 27.99,
      "url": "https://itad.link/018d9386-5634-71ca-ac17-8fff41b3730d/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 53.97,
+     "regular": 59.97,
+     "low": 27.99,
+     "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b1231da5/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -197,15 +206,6 @@
      "regular": 59.99,
      "low": 27.99,
      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b174890d/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "platform": "PC",
-     "amount": 54.08,
-     "regular": 60.09,
-     "low": 27.99,
-     "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b1231da5/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -402,8 +402,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 49.86,
-     "regular": 55.4,
+     "amount": 49.89,
+     "regular": 55.43,
      "low": 9.94,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea609b3254/?app=w5ppeb",
      "tier": "wait"
@@ -411,8 +411,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 50.78,
-     "regular": 55.4,
+     "amount": 50.81,
+     "regular": 55.43,
      "low": 9.94,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea61aae399/?app=w5ppeb",
      "tier": "wait"
@@ -424,6 +424,15 @@
      "regular": 59.99,
      "low": 9.94,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea61040420/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 53.97,
+     "regular": 59.97,
+     "low": 9.94,
+     "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea627197c2/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -445,15 +454,6 @@
      "tier": "wait"
     },
     {
-     "shop": "GamesPlanet UK",
-     "platform": "PC",
-     "amount": 54.08,
-     "regular": 60.09,
-     "low": 9.94,
-     "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea627197c2/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "PlayStation Store",
      "platform": "PlayStation",
      "amount": 17.98,
@@ -466,8 +466,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 49.86,
-     "regular": 55.4,
+     "amount": 49.89,
+     "regular": 55.43,
      "shop": "GamesPlanet US",
      "low": 9.94,
      "verdict": "wait"
@@ -650,8 +650,8 @@
    "year": 2022,
    "metascore": 94,
    "price": {
-    "amount": 51.24,
-    "regular": 55.4,
+    "amount": 51.27,
+    "regular": 55.43,
     "shop": "WinGameStore",
     "platform": "PC",
     "url": "https://itad.link/01921f59-5049-73b2-a0be-b6f4c40cb79a/?app=w5ppeb"
@@ -661,10 +661,19 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 51.24,
-     "regular": 55.4,
+     "amount": 51.27,
+     "regular": 55.43,
      "low": 32.46,
      "url": "https://itad.link/01921f59-5049-73b2-a0be-b6f4c40cb79a/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 53.97,
+     "regular": 59.97,
+     "low": 32.46,
+     "url": "https://itad.link/018fcdca-7dfb-7351-a91f-b6f8dd099591/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -683,15 +692,6 @@
      "regular": 59.99,
      "low": 32.46,
      "url": "https://itad.link/018ff4c5-d431-7365-9969-7c145c641c79/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "platform": "PC",
-     "amount": 54.08,
-     "regular": 60.09,
-     "low": 32.46,
-     "url": "https://itad.link/018fcdca-7dfb-7351-a91f-b6f8dd099591/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -725,8 +725,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 51.24,
-     "regular": 55.4,
+     "amount": 51.27,
+     "regular": 55.43,
      "shop": "WinGameStore",
      "low": 32.46,
      "verdict": "wait"
@@ -917,8 +917,8 @@
    "year": 2024,
    "metascore": 94,
    "price": {
-    "amount": 34.16,
-    "regular": 36.93,
+    "amount": 34.18,
+    "regular": 36.95,
     "shop": "WinGameStore",
     "platform": "PC",
     "url": "https://itad.link/018dd75b-5f81-71f4-82ae-e24e27ba702a/?app=w5ppeb"
@@ -928,8 +928,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 34.16,
-     "regular": 36.93,
+     "amount": 34.18,
+     "regular": 36.95,
      "low": 29.98,
      "url": "https://itad.link/018dd75b-5f81-71f4-82ae-e24e27ba702a/?app=w5ppeb",
      "tier": "wait"
@@ -964,8 +964,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 37.85,
-     "regular": 42.06,
+     "amount": 37.78,
+     "regular": 41.98,
      "low": 29.98,
      "url": "https://itad.link/018dd1b5-6c36-7058-958b-0c9ea83c1d2f/?app=w5ppeb",
      "tier": "wait"
@@ -983,8 +983,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 34.16,
-     "regular": 36.93,
+     "amount": 34.18,
+     "regular": 36.95,
      "shop": "WinGameStore",
      "low": 29.98,
      "verdict": "wait"
@@ -1000,8 +1000,8 @@
    "year": 2024,
    "metascore": 94,
    "price": {
-    "amount": 35.08,
-    "regular": 36.93,
+    "amount": 35.1,
+    "regular": 36.95,
     "shop": "GamesPlanet US",
     "platform": "PC",
     "url": "https://itad.link/018ff4fc-8d6b-726a-86c5-1d280f6bb356/?app=w5ppeb"
@@ -1011,8 +1011,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 35.08,
-     "regular": 36.93,
+     "amount": 35.1,
+     "regular": 36.95,
      "low": 23.11,
      "url": "https://itad.link/018ff4fc-8d6b-726a-86c5-1d280f6bb356/?app=w5ppeb",
      "tier": "wait"
@@ -1020,8 +1020,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 35.08,
-     "regular": 36.93,
+     "amount": 35.1,
+     "regular": 36.95,
      "low": 23.11,
      "url": "https://itad.link/018ff9a2-d6c3-718d-9cc4-eb6b5dbaac9c/?app=w5ppeb",
      "tier": "wait"
@@ -1056,8 +1056,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 39.95,
-     "regular": 42.06,
+     "amount": 39.88,
+     "regular": 41.98,
      "low": 23.11,
      "url": "https://itad.link/018ff4fc-71ad-729d-981f-8b4fdb01142d/?app=w5ppeb",
      "tier": "wait"
@@ -1075,8 +1075,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 35.08,
-     "regular": 36.93,
+     "amount": 35.1,
+     "regular": 36.95,
      "shop": "GamesPlanet US",
      "low": 23.11,
      "verdict": "wait"
@@ -1359,8 +1359,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 43.26,
-     "regular": 48.07,
+     "amount": 43.18,
+     "regular": 47.97,
      "low": 27.15,
      "url": "https://itad.link/01948e7a-1cc6-7210-9a46-5f29e81638cb/?app=w5ppeb",
      "tier": "wait"
@@ -1368,8 +1368,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 43.67,
-     "regular": 46.16,
+     "amount": 43.69,
+     "regular": 46.19,
      "low": 27.15,
      "url": "https://itad.link/01a044c3-bd11-7196-9279-b194f8f8d996/?app=w5ppeb",
      "tier": "wait"
@@ -1495,8 +1495,8 @@
    "year": 2022,
    "metascore": 93,
    "price": {
-    "amount": 41.55,
-    "regular": 46.16,
+    "amount": 41.57,
+    "regular": 46.19,
     "shop": "GamesPlanet US",
     "platform": "PC",
     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e68913c06f/?app=w5ppeb"
@@ -1506,28 +1506,28 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 41.55,
-     "regular": 46.16,
+     "amount": 41.57,
+     "regular": 46.19,
      "low": 15.76,
      "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e68913c06f/?app=w5ppeb",
      "tier": "wait"
     },
     {
-     "shop": "WinGameStore",
+     "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 43.21,
-     "regular": 46.16,
+     "amount": 43.18,
+     "regular": 47.97,
      "low": 15.76,
-     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e690ecf07b/?app=w5ppeb",
+     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e6872ef7e9/?app=w5ppeb",
      "tier": "wait"
     },
     {
-     "shop": "GamesPlanet UK",
+     "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 43.26,
-     "regular": 48.07,
+     "amount": 43.23,
+     "regular": 46.19,
      "low": 15.76,
-     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e6872ef7e9/?app=w5ppeb",
+     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e690ecf07b/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1561,8 +1561,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 41.55,
-     "regular": 46.16,
+     "amount": 41.57,
+     "regular": 46.19,
      "shop": "GamesPlanet US",
      "low": 15.76,
      "verdict": "wait"
@@ -1616,14 +1616,41 @@
    "year": 2023,
    "metascore": 93,
    "price": {
-    "amount": 9.0,
+    "amount": 9.24,
     "regular": 39.99,
-    "shop": "GamersGate",
+    "shop": "GamesPlanet DE",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd368b2d6d6/?app=w5ppeb"
+    "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352b3c5c9/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/resident-evil-4.jpg",
    "deals": [
+    {
+     "shop": "GamesPlanet DE",
+     "platform": "PC",
+     "amount": 9.24,
+     "regular": 39.99,
+     "low": 2.49,
+     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352b3c5c9/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "platform": "PC",
+     "amount": 9.24,
+     "regular": 39.99,
+     "low": 2.49,
+     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352932a37/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 9.74,
+     "regular": 41.98,
+     "low": 2.49,
+     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd351964d51/?app=w5ppeb",
+     "tier": "wait"
+    },
     {
      "shop": "Steam",
      "platform": "PC",
@@ -1631,15 +1658,6 @@
      "regular": 39.99,
      "low": 2.49,
      "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd3628d64bf/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamersGate",
-     "platform": "PC",
-     "amount": 10.0,
-     "regular": 39.99,
-     "low": 2.49,
-     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd368b2d6d6/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1652,28 +1670,10 @@
      "tier": "wait"
     },
     {
-     "shop": "GamesPlanet DE",
-     "platform": "PC",
-     "amount": 35.99,
-     "regular": 39.99,
-     "low": 2.49,
-     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352b3c5c9/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "platform": "PC",
-     "amount": 35.99,
-     "regular": 39.99,
-     "low": 2.49,
-     "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd352932a37/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 36.93,
-     "regular": 36.93,
+     "amount": 36.95,
+     "regular": 36.95,
      "low": 2.49,
      "url": "https://itad.link/018d9386-b8da-7127-8f10-5bd364dc225d/?app=w5ppeb",
      "tier": "wait"
@@ -1700,9 +1700,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 9.0,
+     "amount": 9.24,
      "regular": 39.99,
-     "shop": "GamersGate",
+     "shop": "GamesPlanet DE",
      "low": 2.49,
      "verdict": "wait"
     },
@@ -1923,14 +1923,41 @@
    "year": 2023,
    "metascore": 92,
    "price": {
-    "amount": 18.0,
+    "amount": 18.26,
     "regular": 39.99,
-    "shop": "GamersGate",
+    "shop": "GamesPlanet DE",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-d551-7173-84ae-8087032ab69a/?app=w5ppeb"
+    "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da84f62b0/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/street-fighter-6.jpg",
    "deals": [
+    {
+     "shop": "GamesPlanet DE",
+     "platform": "PC",
+     "amount": 18.26,
+     "regular": 39.99,
+     "low": 12.66,
+     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da84f62b0/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "platform": "PC",
+     "amount": 18.26,
+     "regular": 39.99,
+     "low": 12.66,
+     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da8ebb7e5/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 19.18,
+     "regular": 41.98,
+     "low": 12.66,
+     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da9172ba2/?app=w5ppeb",
+     "tier": "wait"
+    },
     {
      "shop": "Steam",
      "platform": "PC",
@@ -1938,15 +1965,6 @@
      "regular": 39.99,
      "low": 12.66,
      "url": "https://itad.link/018d9386-d550-72b1-872a-5f4db5f4729d/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamersGate",
-     "platform": "PC",
-     "amount": 20.0,
-     "regular": 39.99,
-     "low": 12.66,
-     "url": "https://itad.link/018d9386-d551-7173-84ae-8087032ab69a/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1968,24 +1986,6 @@
      "tier": "wait"
     },
     {
-     "shop": "WinGameStore",
-     "platform": "PC",
-     "amount": 32.87,
-     "regular": 36.93,
-     "low": 12.66,
-     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4db5715721/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "platform": "PC",
-     "amount": 35.99,
-     "regular": 39.99,
-     "low": 12.66,
-     "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da8ebb7e5/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "PlayStation Store",
      "platform": "PlayStation",
      "amount": 19.97,
@@ -1998,9 +1998,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 18.0,
+     "amount": 18.26,
      "regular": 39.99,
-     "shop": "GamersGate",
+     "shop": "GamesPlanet DE",
      "low": 12.66,
      "verdict": "wait"
     },
@@ -2185,8 +2185,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 58.17,
-     "regular": 64.63,
+     "amount": 58.2,
+     "regular": 64.67,
      "low": 13.99,
      "url": "https://itad.link/018d9386-8d1a-713d-be96-784f99ed8984/?app=w5ppeb",
      "tier": "wait"
@@ -2221,8 +2221,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 64.63,
-     "regular": 64.63,
+     "amount": 64.67,
+     "regular": 64.67,
      "low": 13.99,
      "url": "https://itad.link/018d9386-8d1a-713d-be96-784f9b971f15/?app=w5ppeb",
      "tier": "wait"
@@ -2285,8 +2285,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 49.86,
-     "regular": 55.4,
+     "amount": 49.89,
+     "regular": 55.43,
      "low": 14.93,
      "url": "https://itad.link/018defbf-b96b-7112-ae68-75a25afc581d/?app=w5ppeb",
      "tier": "wait"
@@ -2294,8 +2294,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 51.61,
-     "regular": 55.4,
+     "amount": 51.64,
+     "regular": 55.43,
      "low": 14.93,
      "url": "https://itad.link/018debbe-30be-73e6-98b4-f318a36c2a9f/?app=w5ppeb",
      "tier": "wait"
@@ -2385,8 +2385,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 24.91,
-     "regular": 27.69,
+     "amount": 24.93,
+     "regular": 27.71,
      "low": 13.55,
      "url": "https://itad.link/0196210e-6c55-724f-a1c1-8c95f55ac188/?app=w5ppeb",
      "tier": "wait"
@@ -2394,10 +2394,19 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 24.92,
-     "regular": 27.69,
+     "amount": 24.94,
+     "regular": 27.71,
      "low": 13.55,
      "url": "https://itad.link/01962021-0e48-727c-a562-0e465398066c/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 26.98,
+     "regular": 29.98,
+     "low": 13.55,
+     "url": "https://itad.link/01962020-d062-7203-910e-844ad007ec28/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -2416,15 +2425,6 @@
      "regular": 29.99,
      "low": 13.55,
      "url": "https://itad.link/01962020-e6b1-7335-bf48-2bb43d52ccff/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "platform": "PC",
-     "amount": 27.03,
-     "regular": 30.04,
-     "low": 13.55,
-     "url": "https://itad.link/01962020-d062-7203-910e-844ad007ec28/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -2511,8 +2511,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 42.93,
-     "regular": 46.16,
+     "amount": 42.96,
+     "regular": 46.19,
      "low": 30.48,
      "url": "https://itad.link/019642c3-b653-70f2-9b7b-11d9abd96515/?app=w5ppeb",
      "tier": "wait"
@@ -2520,8 +2520,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 43.39,
-     "regular": 46.16,
+     "amount": 43.42,
+     "regular": 46.19,
      "low": 30.48,
      "url": "https://itad.link/019639f7-a1cb-72c0-9e3b-bc5f9caa4ebc/?app=w5ppeb",
      "tier": "wait"
@@ -2599,8 +2599,8 @@
    "year": 2020,
    "metascore": 91,
    "price": {
-    "amount": 41.55,
-    "regular": 46.16,
+    "amount": 41.57,
+    "regular": 46.19,
     "shop": "GamesPlanet US",
     "platform": "PC",
     "url": "https://itad.link/018d9386-448e-7241-9acb-20db9e9a050f/?app=w5ppeb"
@@ -2610,8 +2610,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 41.55,
-     "regular": 46.16,
+     "amount": 41.57,
+     "regular": 46.19,
      "low": 11.08,
      "url": "https://itad.link/018d9386-448e-7241-9acb-20db9e9a050f/?app=w5ppeb",
      "tier": "wait"
@@ -2637,8 +2637,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 45.42,
-     "regular": 50.47,
+     "amount": 45.34,
+     "regular": 50.37,
      "low": 11.08,
      "url": "https://itad.link/018d9386-448e-7241-9acb-20db9f5e4b50/?app=w5ppeb",
      "tier": "wait"
@@ -2665,8 +2665,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 41.55,
-     "regular": 46.16,
+     "amount": 41.57,
+     "regular": 46.19,
      "shop": "GamesPlanet US",
      "low": 11.08,
      "verdict": "wait"
@@ -2956,10 +2956,19 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 27.69,
-     "regular": 27.69,
+     "amount": 27.71,
+     "regular": 27.71,
      "low": 5.99,
      "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478aa7f9cf/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 29.98,
+     "regular": 29.98,
+     "low": 5.99,
+     "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478ab20cb2/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -2978,15 +2987,6 @@
      "regular": 29.99,
      "low": 5.99,
      "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478bace319/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "Epic Game Store",
-     "platform": "PC",
-     "amount": 29.99,
-     "regular": 29.99,
-     "low": 5.99,
-     "url": "https://itad.link/018d959e-6853-717a-8926-2e87c6fbb4f4/?app=w5ppeb",
      "tier": "wait"
     }
    ],
@@ -3189,8 +3189,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 35.08,
-     "regular": 36.93,
+     "amount": 35.1,
+     "regular": 36.95,
      "low": 14.99,
      "url": "https://itad.link/01a084d8-be9e-71be-b4a8-d609c6e6ae22/?app=w5ppeb",
      "tier": "wait"
@@ -3198,8 +3198,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 35.27,
-     "regular": 36.93,
+     "amount": 35.29,
+     "regular": 36.95,
      "low": 14.99,
      "url": "https://itad.link/01a0817b-a513-7383-bcf7-9f8ed4126754/?app=w5ppeb",
      "tier": "wait"
@@ -3490,8 +3490,8 @@
    "year": 2026,
    "metascore": 91,
    "price": {
-    "amount": 16.61,
-    "regular": 18.46,
+    "amount": 16.62,
+    "regular": 18.47,
     "shop": "GamesPlanet US",
     "platform": "PC",
     "url": "https://itad.link/019f3d8a-4442-73bd-8503-183c83a4a513/?app=w5ppeb"
@@ -3501,8 +3501,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 16.61,
-     "regular": 18.46,
+     "amount": 16.62,
+     "regular": 18.47,
      "low": 8.02,
      "url": "https://itad.link/019f3d8a-4442-73bd-8503-183c83a4a513/?app=w5ppeb",
      "tier": "wait"
@@ -3537,8 +3537,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 19.46,
-     "regular": 21.62,
+     "amount": 19.42,
+     "regular": 21.58,
      "low": 8.02,
      "url": "https://itad.link/019f3d8a-22ec-72de-990f-fb1f990c84d1/?app=w5ppeb",
      "tier": "wait"
@@ -3556,8 +3556,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 16.61,
-     "regular": 18.46,
+     "amount": 16.62,
+     "regular": 18.47,
      "shop": "GamesPlanet US",
      "low": 8.02,
      "verdict": "wait"
@@ -4027,8 +4027,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 19.61,
-     "regular": 23.08,
+     "amount": 19.63,
+     "regular": 23.09,
      "low": 7.26,
      "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d919e78b8/?app=w5ppeb",
      "tier": "wait"
@@ -4036,8 +4036,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 20.42,
-     "regular": 24.03,
+     "amount": 20.38,
+     "regular": 23.98,
      "low": 7.26,
      "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d96d2e72c/?app=w5ppeb",
      "tier": "wait"
@@ -4118,8 +4118,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 16.61,
-     "regular": 18.46,
+     "amount": 16.62,
+     "regular": 18.47,
      "low": 7.38,
      "url": "https://itad.link/018eada6-93c9-70a8-b447-2384934ab130/?app=w5ppeb",
      "tier": "wait"
@@ -4145,8 +4145,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 18.38,
-     "regular": 20.42,
+     "amount": 18.34,
+     "regular": 20.38,
      "low": 7.38,
      "url": "https://itad.link/018eada6-7965-73fc-8daf-c91d4dc9467f/?app=w5ppeb",
      "tier": "wait"
@@ -4154,8 +4154,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 18.46,
-     "regular": 18.46,
+     "amount": 18.47,
+     "regular": 18.47,
      "low": 7.38,
      "url": "https://itad.link/0194707d-5ee1-7140-9dda-06bac430ded0/?app=w5ppeb",
      "tier": "wait"
@@ -4181,8 +4181,8 @@
    "year": 2023,
    "metascore": 90,
    "price": {
-    "amount": 52.17,
-    "regular": 55.4,
+    "amount": 52.19,
+    "regular": 55.43,
     "shop": "WinGameStore",
     "platform": "PC",
     "url": "https://itad.link/0194dbbd-a122-7285-a6b3-f07bdcdcb7a8/?app=w5ppeb"
@@ -4192,10 +4192,19 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 52.17,
-     "regular": 55.4,
+     "amount": 52.19,
+     "regular": 55.43,
      "low": 32.51,
      "url": "https://itad.link/0194dbbd-a122-7285-a6b3-f07bdcdcb7a8/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "platform": "PC",
+     "amount": 53.97,
+     "regular": 59.97,
+     "low": 32.51,
+     "url": "https://itad.link/0194b80c-e8ad-704b-bca3-80d5157e8459/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -4214,15 +4223,6 @@
      "regular": 59.99,
      "low": 32.51,
      "url": "https://itad.link/0194b80d-0344-72bf-85e7-a813bef74adc/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "platform": "PC",
-     "amount": 54.08,
-     "regular": 60.09,
-     "low": 32.51,
-     "url": "https://itad.link/0194b80c-e8ad-704b-bca3-80d5157e8459/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -4256,8 +4256,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 52.17,
-     "regular": 55.4,
+     "amount": 52.19,
+     "regular": 55.43,
      "shop": "WinGameStore",
      "low": 32.51,
      "verdict": "wait"
@@ -4495,7 +4495,7 @@
      "shop": "GamesPlanet US",
      "platform": "PC",
      "amount": 12.46,
-     "regular": 13.84,
+     "regular": 13.85,
      "low": 9.41,
      "url": "https://itad.link/018dc708-d7bb-70ce-95fe-f7bcc9f17eb3/?app=w5ppeb",
      "tier": "wait"
@@ -4530,8 +4530,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 13.81,
-     "regular": 15.37,
+     "amount": 13.78,
+     "regular": 15.34,
      "low": 9.41,
      "url": "https://itad.link/018dc708-c469-7157-90ca-659fa4f9bd09/?app=w5ppeb",
      "tier": "wait"
@@ -4557,8 +4557,8 @@
    "year": 2024,
    "metascore": 90,
    "price": {
-    "amount": 33.23,
-    "regular": 36.93,
+    "amount": 33.25,
+    "regular": 36.95,
     "shop": "GamesPlanet US",
     "platform": "PC",
     "url": "https://itad.link/018d9386-dbed-7395-965a-a9779e43f1b4/?app=w5ppeb"
@@ -4568,8 +4568,8 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 33.23,
-     "regular": 36.93,
+     "amount": 33.25,
+     "regular": 36.95,
      "low": 18.48,
      "url": "https://itad.link/018d9386-dbed-7395-965a-a9779e43f1b4/?app=w5ppeb",
      "tier": "wait"
@@ -4604,8 +4604,8 @@
     {
      "shop": "WinGameStore",
      "platform": "PC",
-     "amount": 36.93,
-     "regular": 36.93,
+     "amount": 36.95,
+     "regular": 36.95,
      "low": 18.48,
      "url": "https://itad.link/018d9386-dbed-7395-965a-a9779fb0f88b/?app=w5ppeb",
      "tier": "wait"
@@ -4641,8 +4641,8 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 33.23,
-     "regular": 36.93,
+     "amount": 33.25,
+     "regular": 36.95,
      "shop": "GamesPlanet US",
      "low": 18.48,
      "verdict": "wait"
@@ -4813,8 +4813,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 64.9,
-     "regular": 72.11,
+     "amount": 64.77,
+     "regular": 71.97,
      "low": 52.49,
      "url": "https://itad.link/019e3ea0-7932-735c-a261-8270bf1538c5/?app=w5ppeb",
      "tier": "wait"
