@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:31:33.581000+00:00",
+ "updated": "2026-12-06T16:35:34.994000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -2617,15 +2617,6 @@
      "tier": "wait"
     },
     {
-     "shop": "Fanatical",
-     "platform": "PC",
-     "amount": 43.49,
-     "regular": 49.99,
-     "low": 11.08,
-     "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb95512de/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "GamesPlanet FR",
      "platform": "PC",
      "amount": 44.99,
@@ -2659,6 +2650,15 @@
      "regular": 49.99,
      "low": 11.08,
      "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb5f93ced/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "Microsoft Store",
+     "platform": "PC",
+     "amount": 49.99,
+     "regular": 49.99,
+     "low": 11.08,
+     "url": "https://itad.link/018d9386-448e-7241-9acb-20dba71f6157/?app=w5ppeb",
      "tier": "wait"
     }
    ],
