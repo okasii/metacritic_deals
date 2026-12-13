@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:22:05.745000+00:00",
+ "updated": "2026-12-13T06:56:48.622000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -383,7 +383,7 @@
    ],
    "low": 69.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "persona-5-royal",
@@ -521,7 +521,7 @@
    ],
    "low": 18.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "hades-ii",
@@ -871,7 +871,7 @@
    ],
    "low": 39.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "astro-bot",
@@ -2053,7 +2053,7 @@
    ],
    "low": 59.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "xenoblade-chronicles-3-future-redeemed",
@@ -3320,7 +3320,7 @@
    ],
    "low": 69.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "split-fiction",
@@ -3603,7 +3603,7 @@
    ],
    "low": 59.99,
    "verdict": "wait",
-   "reason": "only 42 days of price history, verdicts start after 60"
+   "reason": "only 43 days of price history, verdicts start after 60"
   },
   {
    "slug": "tony-hawks-pro-skater-1-2",
