@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:14:17.400000+00:00",
+ "updated": "2026-12-19T10:52:56.623000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -230,9 +230,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 34.31,
+     "amount": 32.75,
      "regular": 59.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 27.99,
      "verdict": "wait"
     },
@@ -466,9 +466,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 15.84,
+     "amount": 15.12,
      "regular": 59.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 9.94,
      "verdict": "wait"
     },
@@ -650,11 +650,11 @@
    "year": 2022,
    "metascore": 94,
    "price": {
-    "amount": 30.25,
-    "regular": 56.2,
-    "shop": "WinGameStore",
+    "amount": 30.23,
+    "regular": 59.99,
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/01921f59-5049-73b2-a0be-b6f4c40cb79a/?app=w5ppeb"
+    "url": "https://itad.link/01920b3f-30da-70ac-b8f0-c301f7ff67a8/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/god-of-war-ragnar-k.jpg",
    "deals": [
@@ -725,9 +725,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 30.25,
-     "regular": 56.2,
-     "shop": "WinGameStore",
+     "amount": 30.23,
+     "regular": 59.99,
+     "shop": "GameBillet",
      "low": 30.1,
      "verdict": "good"
     },
@@ -742,7 +742,7 @@
    ],
    "low": 30.1,
    "verdict": "good",
-   "reason": "€0.15 (0%) above the 2-year low of €30.10"
+   "reason": "€0.13 (0%) above the 2-year low of €30.10"
   },
   {
    "slug": "the-witcher-3-wild-hunt-complete-edition",
@@ -917,11 +917,11 @@
    "year": 2024,
    "metascore": 94,
    "price": {
-    "amount": 34.66,
-    "regular": 37.47,
-    "shop": "WinGameStore",
+    "amount": 31.89,
+    "regular": 39.99,
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/018dd75b-5f81-71f4-82ae-e24e27ba702a/?app=w5ppeb"
+    "url": "https://itad.link/018de698-9ef0-70fc-aaf6-2f03b32cbcff/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/elden-ring-shadow-of-the-erdtree.jpg",
    "deals": [
@@ -983,16 +983,16 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 34.66,
-     "regular": 37.47,
-     "shop": "WinGameStore",
+     "amount": 31.89,
+     "regular": 39.99,
+     "shop": "GameBillet",
      "low": 29.98,
-     "verdict": "wait"
+     "verdict": "good"
     }
    ],
    "low": 29.98,
-   "verdict": "wait",
-   "reason": "2-year low is €29.98"
+   "verdict": "good",
+   "reason": "€1.91 (6%) above the 2-year low of €29.98"
   },
   {
    "slug": "metaphor-refantazio",
@@ -2165,11 +2165,11 @@
    "year": 2024,
    "metascore": 92,
    "price": {
-    "amount": 12.32,
+    "amount": 11.76,
     "regular": 69.99,
-    "shop": "GreenManGaming",
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/018f8812-ccb2-7252-91c1-d7308a51a81f/?app=w5ppeb"
+    "url": "https://itad.link/018d9386-8d1a-713d-be96-784f9742d946/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/like-a-dragon-infinite-wealth.jpg",
    "deals": [
@@ -2240,9 +2240,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 12.32,
+     "amount": 11.76,
      "regular": 69.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 12.32,
      "verdict": "worth"
     },
@@ -2257,7 +2257,7 @@
    ],
    "low": 12.32,
    "verdict": "worth",
-   "reason": "matches the all-time low (Dec 2026)"
+   "reason": "new all-time low, €0.56 under the previous €12.32"
   },
   {
    "slug": "shin-megami-tensei-v-vengeance",
@@ -2340,9 +2340,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 15.84,
+     "amount": 15.12,
      "regular": 59.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 14.93,
      "verdict": "good"
     },
@@ -2493,7 +2493,7 @@
     {
      "shop": "Zapagames",
      "platform": "PC",
-     "amount": 31.48,
+     "amount": 31.49,
      "regular": 49.99,
      "low": 30.48,
      "url": "https://itad.link/01a08df7-da51-7371-847c-534f6791df31/?app=w5ppeb",
@@ -2599,11 +2599,11 @@
    "year": 2020,
    "metascore": 91,
    "price": {
-    "amount": 12.9,
+    "amount": 12.6,
     "regular": 49.99,
-    "shop": "GreenManGaming",
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/018d9386-448e-7241-9acb-20db9da64aff/?app=w5ppeb"
+    "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb5f93ced/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/crusader-kings-iii.jpg",
    "deals": [
@@ -2665,16 +2665,16 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 12.9,
+     "amount": 12.6,
      "regular": 49.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 11.08,
      "verdict": "good"
     }
    ],
    "low": 11.08,
    "verdict": "good",
-   "reason": "€1.82 (16%) above the 2-year low of €11.08"
+   "reason": "€1.52 (14%) above the 2-year low of €11.08"
   },
   {
    "slug": "f1-2020",
@@ -3169,11 +3169,11 @@
    "year": 2024,
    "metascore": 91,
    "price": {
-    "amount": 24.02,
+    "amount": 22.92,
     "regular": 38.99,
-    "shop": "GreenManGaming",
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/01a08b63-204f-716f-9fa0-e82eeb586e45/?app=w5ppeb"
+    "url": "https://itad.link/01a0c2ae-21ab-724f-b0e5-1456d0af6885/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/satisfactory.jpg",
    "deals": [
@@ -3235,9 +3235,9 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 24.02,
+     "amount": 22.92,
      "regular": 38.99,
-     "shop": "GreenManGaming",
+     "shop": "GameBillet",
      "low": 14.99,
      "verdict": "wait"
     }
@@ -4483,11 +4483,11 @@
    "year": 2024,
    "metascore": 90,
    "price": {
-    "amount": 9.41,
+    "amount": 9.4,
     "regular": 13.99,
-    "shop": "IndieGala Store",
+    "shop": "GameBillet",
     "platform": "PC",
-    "url": "https://itad.link/018dc81f-5896-73ab-9115-dab57e54edf3/?app=w5ppeb"
+    "url": "https://itad.link/018dd6b7-9c57-731f-8779-626d9d4ed3e8/?app=w5ppeb"
    },
    "cover": "https://worthityet.com/static/covers/balatro.jpg",
    "deals": [
@@ -4549,16 +4549,16 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 9.41,
+     "amount": 9.4,
      "regular": 13.99,
-     "shop": "IndieGala Store",
+     "shop": "GameBillet",
      "low": 9.41,
      "verdict": "worth"
     }
    ],
    "low": 9.41,
    "verdict": "worth",
-   "reason": "matches the all-time low (Nov 2026)"
+   "reason": "new all-time low, €0.01 under the previous €9.41"
   },
   {
    "slug": "tekken-8",
