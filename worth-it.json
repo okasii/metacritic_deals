@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:44:08.395000+00:00",
+ "updated": "2027-01-01T13:47:23.462000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -36,7 +36,7 @@
     {
      "shop": "Zapagames",
      "platform": "PC",
-     "amount": 8.11,
+     "amount": 8.12,
      "regular": 37.99,
      "low": 3.59,
      "url": "https://itad.link/01a08df7-cde1-7010-b1c7-f0a365f42a48/?app=w5ppeb",
@@ -706,8 +706,8 @@
     {
      "shop": "IndieGala Store",
      "platform": "PC",
-     "amount": 33.98,
-     "regular": 56.64,
+     "amount": 34.12,
+     "regular": 56.88,
      "low": 30.1,
      "url": "https://itad.link/01920bcf-6b5d-714a-8566-c4378dce0855/?app=w5ppeb",
      "tier": "wait"
@@ -797,7 +797,7 @@
     {
      "shop": "Humble Store",
      "platform": "PC",
-     "amount": 20.0,
+     "amount": 49.99,
      "regular": 49.99,
      "low": 9.99,
      "url": "https://itad.link/018d9386-f72d-7282-ba92-7e684ee17d0b/?app=w5ppeb",
@@ -1923,7 +1923,7 @@
    "year": 2023,
    "metascore": 92,
    "price": {
-    "amount": 15.57,
+    "amount": 15.58,
     "regular": 39.99,
     "shop": "Zapagames",
     "platform": "PC",
@@ -1934,7 +1934,7 @@
     {
      "shop": "Zapagames",
      "platform": "PC",
-     "amount": 15.57,
+     "amount": 15.58,
      "regular": 39.99,
      "low": 12.66,
      "url": "https://itad.link/01a08df7-cc56-7289-b9f0-698dd8ca8670/?app=w5ppeb",
@@ -1947,15 +1947,6 @@
      "regular": 37.92,
      "low": 12.66,
      "url": "https://itad.link/018d9386-d550-72b1-872a-5f4db5715721/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "PlayerLand",
-     "platform": "PC",
-     "amount": 17.99,
-     "regular": 39.99,
-     "low": 12.66,
-     "url": "https://itad.link/019c0b72-7f92-72dd-b145-6685ee9a159f/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1977,12 +1968,21 @@
      "tier": "wait"
     },
     {
-     "shop": "Muve",
+     "shop": "PlanetPlay",
      "platform": "PC",
      "amount": 19.99,
      "regular": 39.99,
      "low": 12.66,
-     "url": "https://itad.link/019eb6e4-ebe0-710b-9c0b-c886ecef6a63/?app=w5ppeb",
+     "url": "https://itad.link/019852bb-6bbe-7394-bf60-1e340ba4cd42/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "GameBillet",
+     "platform": "PC",
+     "amount": 20.0,
+     "regular": 39.99,
+     "low": 12.66,
+     "url": "https://itad.link/018d9386-d551-7173-84ae-80870e7c5bf9/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -1998,7 +1998,7 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 15.57,
+     "amount": 15.58,
      "regular": 39.99,
      "shop": "Zapagames",
      "low": 12.66,
@@ -2090,15 +2090,6 @@
      "low": 7.49,
      "url": "https://itad.link/01949387-05f4-72c0-90c6-bd1d15355ffa/?app=w5ppeb",
      "tier": "worth"
-    },
-    {
-     "shop": "GreenManGaming",
-     "platform": "PC",
-     "amount": 7.5,
-     "regular": 49.99,
-     "low": 7.49,
-     "url": "https://itad.link/0193c03b-359f-731c-9402-8629eff3dbd4/?app=w5ppeb",
-     "tier": "good"
     },
     {
      "shop": "Microsoft Store",
@@ -2376,7 +2367,7 @@
     {
      "shop": "Zapagames",
      "platform": "PC",
-     "amount": 11.69,
+     "amount": 11.7,
      "regular": 29.99,
      "low": 11.66,
      "url": "https://itad.link/01a08df7-d9b2-71bb-b0af-cd9e0612a61d/?app=w5ppeb",
@@ -2449,7 +2440,7 @@
    "platforms": [
     {
      "platform": "pc",
-     "amount": 11.69,
+     "amount": 11.7,
      "regular": 29.99,
      "shop": "Zapagames",
      "low": 11.66,
@@ -2807,15 +2798,6 @@
      "tier": "wait"
     },
     {
-     "shop": "Humble Store",
-     "platform": "PC",
-     "amount": 15.0,
-     "regular": 59.99,
-     "low": 5.99,
-     "url": "https://itad.link/018d9386-b276-7290-91a1-7017f57c4737/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "PlayerLand",
      "platform": "PC",
      "amount": 53.99,
@@ -2840,6 +2822,15 @@
      "regular": 59.99,
      "low": 5.99,
      "url": "https://itad.link/018d9386-b276-7290-91a1-7017f49650ca/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "Humble Store",
+     "platform": "PC",
+     "amount": 59.99,
+     "regular": 59.99,
+     "low": 5.99,
+     "url": "https://itad.link/018d9386-b276-7290-91a1-7017f57c4737/?app=w5ppeb",
      "tier": "wait"
     },
     {
@@ -3225,7 +3216,7 @@
     {
      "shop": "GamesPlanet US",
      "platform": "PC",
-     "amount": 25.24,
+     "amount": 25.23,
      "regular": 37.92,
      "low": 14.99,
      "url": "https://itad.link/01a084d8-be9e-71be-b4a8-d609c6e6ae22/?app=w5ppeb",
@@ -4528,6 +4519,15 @@
      "tier": "good"
     },
     {
+     "shop": "PlayerLand",
+     "platform": "PC",
+     "amount": 10.99,
+     "regular": 14.0,
+     "low": 9.4,
+     "url": "https://itad.link/019bfb09-3efa-73fb-b0fe-f96025b34951/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
      "shop": "GameBillet",
      "platform": "PC",
      "amount": 11.19,
@@ -4552,15 +4552,6 @@
      "regular": 13.99,
      "low": 9.4,
      "url": "https://itad.link/018dc7ad-451d-702f-a514-9a39a43e2ebc/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
-     "shop": "PlanetPlay",
-     "platform": "PC",
-     "amount": 11.19,
-     "regular": 13.99,
-     "low": 9.4,
-     "url": "https://itad.link/019852bb-3fc8-70f3-8a24-e18e8bba2073/?app=w5ppeb",
      "tier": "wait"
     }
    ],
@@ -4719,15 +4710,6 @@
      "tier": "wait"
     },
     {
-     "shop": "Humble Store",
-     "platform": "PC",
-     "amount": 14.63,
-     "regular": 19.5,
-     "low": 10.9,
-     "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed65bacaf15/?app=w5ppeb",
-     "tier": "wait"
-    },
-    {
      "shop": "GreenManGaming",
      "platform": "PC",
      "amount": 14.63,
@@ -4752,6 +4734,15 @@
      "regular": 19.99,
      "low": 10.9,
      "url": "https://itad.link/019c0b72-7f35-725c-9bd7-2e349440476e/?app=w5ppeb",
+     "tier": "wait"
+    },
+    {
+     "shop": "Humble Store",
+     "platform": "PC",
+     "amount": 19.5,
+     "regular": 19.5,
+     "low": 10.9,
+     "url": "https://itad.link/018d9386-75a1-73f0-9fff-3ed65bacaf15/?app=w5ppeb",
      "tier": "wait"
     },
     {
