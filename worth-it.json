@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:23:51.955000+00:00",
+ "updated": "2027-01-02T14:47:53.435000+00:00",
  "games": [
   {
    "slug": "disco-elysium-the-final-cut",
@@ -202,8 +202,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 35.7,
-     "regular": 60.19,
+     "amount": 35.68,
+     "regular": 60.16,
      "low": 27.99,
      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b1231da5/?app=w5ppeb",
      "tier": "wait"
@@ -697,8 +697,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 33.65,
-     "regular": 60.19,
+     "amount": 33.64,
+     "regular": 60.16,
      "low": 30.1,
      "url": "https://itad.link/018fcdca-7dfb-7351-a91f-b6f8dd099591/?app=w5ppeb",
      "tier": "wait"
@@ -964,8 +964,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 37.91,
-     "regular": 42.13,
+     "amount": 37.9,
+     "regular": 42.11,
      "low": 29.98,
      "url": "https://itad.link/018dd1b5-6c36-7058-958b-0c9ea83c1d2f/?app=w5ppeb",
      "tier": "wait"
@@ -1368,8 +1368,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 30.09,
-     "regular": 48.15,
+     "amount": 30.07,
+     "regular": 48.13,
      "low": 27.15,
      "url": "https://itad.link/01948e7a-1cc6-7210-9a46-5f29e81638cb/?app=w5ppeb",
      "tier": "wait"
@@ -1524,8 +1524,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 18.05,
-     "regular": 48.15,
+     "amount": 18.04,
+     "regular": 48.13,
      "low": 15.76,
      "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e6872ef7e9/?app=w5ppeb",
      "tier": "good"
@@ -3225,8 +3225,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 26.9,
-     "regular": 40.33,
+     "amount": 26.88,
+     "regular": 40.31,
      "low": 14.99,
      "url": "https://itad.link/01a084d8-7531-73ef-95fd-5a6aa9552688/?app=w5ppeb",
      "tier": "wait"
@@ -3538,7 +3538,7 @@
      "shop": "GamesPlanet UK",
      "platform": "PC",
      "amount": 13.94,
-     "regular": 21.66,
+     "regular": 21.65,
      "low": 8.02,
      "url": "https://itad.link/019f3d8a-22ec-72de-990f-fb1f990c84d1/?app=w5ppeb",
      "tier": "wait"
@@ -4055,7 +4055,7 @@
      "shop": "GamesPlanet UK",
      "platform": "PC",
      "amount": 8.2,
-     "regular": 24.07,
+     "regular": 24.06,
      "low": 7.26,
      "url": "https://itad.link/018d9386-3e9e-7264-9e13-578d96d2e72c/?app=w5ppeb",
      "tier": "good"
@@ -4219,8 +4219,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 37.31,
-     "regular": 60.19,
+     "amount": 37.29,
+     "regular": 60.16,
      "low": 32.51,
      "url": "https://itad.link/0194b80c-e8ad-704b-bca3-80d5157e8459/?app=w5ppeb",
      "tier": "wait"
@@ -4631,8 +4631,8 @@
     {
      "shop": "GamesPlanet UK",
      "platform": "PC",
-     "amount": 22.07,
-     "regular": 42.13,
+     "amount": 22.06,
+     "regular": 42.11,
      "low": 18.48,
      "url": "https://itad.link/018d9386-dbed-7395-965a-a9779d1c9241/?app=w5ppeb",
      "tier": "wait"
